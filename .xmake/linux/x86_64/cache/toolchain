@@ -1,149 +1,149 @@
 {
+    gcc_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        __checked = {
+            program = "/usr/bin/gcc",
+            name = "gcc"
+        },
+        plat = "linux",
+        __global = true
+    },
+    fasm_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        __checked = true,
+        plat = "linux",
+        __global = true
+    },
+    go_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        __checked = true,
+        plat = "linux",
+        __global = true
+    },
     tool_platform_linux_x86_64_ld = {
-        toolname = "gxx",
         toolchain_info = {
+            cachekey = "gcc_arch_x86_64_plat_linux",
             name = "gcc",
             plat = "linux",
-            arch = "x86_64",
-            cachekey = "gcc_arch_x86_64_plat_linux"
+            arch = "x86_64"
         },
-        program = "/usr/bin/g++"
+        program = "/usr/bin/g++",
+        toolname = "gxx"
     },
     gfortran_arch_x86_64_plat_linux = {
-        plat = "linux",
         arch = "x86_64",
-        __global = true,
-        __checked = true
-    },
-    yasm_arch_x86_64_plat_linux = {
+        __checked = true,
         plat = "linux",
+        __global = true
+    },
+    nasm_arch_x86_64_plat_linux = {
         arch = "x86_64",
-        __global = true,
-        __checked = true
-    },
-    tool_target_afterfall_linux_x86_64_ld = {
-        toolname = "gxx",
-        toolchain_info = {
-            name = "gcc",
-            plat = "linux",
-            arch = "x86_64",
-            cachekey = "gcc_arch_x86_64_plat_linux"
-        },
-        program = "/usr/bin/g++"
-    },
-    dotnet_arch_x86_64_plat_linux = {
+        __checked = true,
         plat = "linux",
-        __global = true,
-        bindir = "/usr/bin",
-        arch = "x86_64",
-        sdkdir = "/usr/share/dotnet/sdk/10.0.113",
-        sdkver = "10.0.113",
-        __checked = true
-    },
-    nim_arch_x86_64_plat_linux = {
-        nim = "/usr/bin/nim",
-        arch = "x86_64",
-        __global = true,
-        plat = "linux",
-        __checked = true
-    },
-    cuda_arch_x86_64_plat_linux = {
-        plat = "linux",
-        arch = "x86_64",
-        __global = true,
-        __checked = true
+        __global = true
     },
     cross_arch_x86_64_plat_linux = {
+        arch = "x86_64",
         plat = "linux",
+        __global = true
+    },
+    yasm_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        __checked = true,
+        plat = "linux",
+        __global = true
+    },
+    cuda_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        __checked = true,
+        plat = "linux",
+        __global = true
+    },
+    zig_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        __checked = false,
+        plat = "linux",
+        __global = true
+    },
+    fpc_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        __checked = true,
+        plat = "linux",
+        __global = true
+    },
+    nim_arch_x86_64_plat_linux = {
+        plat = "linux",
+        __checked = true,
+        nim = "/usr/bin/nim",
         arch = "x86_64",
         __global = true
     },
-    tool_target_afterfall_linux_x86_64_cc = {
-        toolname = "gcc",
-        toolchain_info = {
-            name = "gcc",
-            plat = "linux",
-            arch = "x86_64",
-            cachekey = "gcc_arch_x86_64_plat_linux"
-        },
-        program = "/usr/bin/gcc"
-    },
     clang_arch_x86_64_plat_linux = {
-        plat = "linux",
         arch = "x86_64",
+        plat = "linux",
+        __global = true
+    },
+    swift_arch_x86_64_plat_linux = {
+        arch = "x86_64",
+        __checked = true,
+        plat = "linux",
         __global = true
     },
     ascendc_arch_x86_64_plat_linux = {
-        plat = "linux",
         arch = "x86_64",
-        __global = true,
-        __checked = false
-    },
-    fpc_arch_x86_64_plat_linux = {
+        __checked = false,
         plat = "linux",
-        arch = "x86_64",
-        __global = true,
-        __checked = true
+        __global = true
     },
-    zig_arch_x86_64_plat_linux = {
-        plat = "linux",
-        arch = "x86_64",
-        __global = true,
-        __checked = false
-    },
-    swift_arch_x86_64_plat_linux = {
-        plat = "linux",
-        arch = "x86_64",
-        __global = true,
-        __checked = true
-    },
-    rust_arch_x86_64_plat_linux = {
-        plat = "linux",
-        arch = "x86_64",
-        __global = true,
-        __checked = true
-    },
-    envs_arch_x86_64_plat_linux = {
-        plat = "linux",
-        arch = "x86_64",
-        __global = true,
-        __checked = true
-    },
-    gcc_arch_x86_64_plat_linux = {
-        plat = "linux",
-        arch = "x86_64",
-        __global = true,
-        __checked = {
-            name = "gcc",
-            program = "/usr/bin/gcc"
-        }
-    },
-    fasm_arch_x86_64_plat_linux = {
-        plat = "linux",
-        arch = "x86_64",
-        __global = true,
-        __checked = true
-    },
-    tool_platform_linux_x86_64_cc = {
-        toolname = "gcc",
+    tool_target_afterfall_linux_x86_64_cc = {
         toolchain_info = {
+            cachekey = "gcc_arch_x86_64_plat_linux",
             name = "gcc",
             plat = "linux",
-            arch = "x86_64",
-            cachekey = "gcc_arch_x86_64_plat_linux"
+            arch = "x86_64"
         },
-        program = "/usr/bin/gcc"
+        program = "/usr/bin/gcc",
+        toolname = "gcc"
     },
-    go_arch_x86_64_plat_linux = {
-        plat = "linux",
+    rust_arch_x86_64_plat_linux = {
         arch = "x86_64",
-        __global = true,
-        __checked = true
+        __checked = true,
+        plat = "linux",
+        __global = true
     },
-    nasm_arch_x86_64_plat_linux = {
-        plat = "linux",
+    envs_arch_x86_64_plat_linux = {
         arch = "x86_64",
+        __checked = true,
+        plat = "linux",
+        __global = true
+    },
+    tool_platform_linux_x86_64_cc = {
+        toolchain_info = {
+            cachekey = "gcc_arch_x86_64_plat_linux",
+            name = "gcc",
+            plat = "linux",
+            arch = "x86_64"
+        },
+        program = "/usr/bin/gcc",
+        toolname = "gcc"
+    },
+    tool_target_afterfall_linux_x86_64_ld = {
+        toolchain_info = {
+            cachekey = "gcc_arch_x86_64_plat_linux",
+            name = "gcc",
+            plat = "linux",
+            arch = "x86_64"
+        },
+        program = "/usr/bin/g++",
+        toolname = "gxx"
+    },
+    dotnet_arch_x86_64_plat_linux = {
         __global = true,
-        __checked = true
+        sdkver = "10.0.113",
+        arch = "x86_64",
+        plat = "linux",
+        sdkdir = "/usr/share/dotnet/sdk/10.0.113",
+        __checked = true,
+        bindir = "/usr/bin"
     }
 }
