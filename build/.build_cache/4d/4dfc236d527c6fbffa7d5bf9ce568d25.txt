@@ -1,0 +1,9 @@
+{
+    errdata = "\27[01m\27[Ksrc/screens/begining_cutscene.c:\27[m\27[K In function ‘\27[01m\27[Kdraw_begining_cutscene\27[m\27[K’:\
+\27[01m\27[Ksrc/screens/begining_cutscene.c:3:92:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kunused parameter ‘\27[01m\27[Ks4\27[m\27[K’ [\27[01;35m\27[K-Wunused-parameter\27[m\27[K]\
+    3 | bool draw_begining_cutscene(int scene, Texture2D s1, Texture2D s2, Texture2D s3, \27[01;35m\27[KTexture2D s4\27[m\27[K, Font font) {\
+      |                                                                                  \27[01;35m\27[K~~~~~~~~~~^~\27[m\27[K\
+At top level:\
+\27[01m\27[Kcc1:\27[m\27[K \27[01;36m\27[Knote: \27[m\27[Kunrecognized command-line option ‘\27[01m\27[K-Wno-gnu-line-marker\27[m\27[K’ may have been intended to silence earlier diagnostics\
+"
+}

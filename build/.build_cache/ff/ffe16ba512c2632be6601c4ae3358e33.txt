@@ -1,0 +1,19 @@
+{
+    errdata = "\27[01m\27[Ksrc/game/game_main.c:\27[m\27[K In function ‘\27[01m\27[Kgame_iterate\27[m\27[K’:\
+\27[01m\27[Ksrc/game/game_main.c:223:38:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kformat ‘\27[01m\27[K\27[01;32m\27[K%d\27[m\27[K\27[m\27[K’ expects argument of type ‘\27[01m\27[K\27[01;32m\27[Kint\27[m\27[K\27[m\27[K’, but argument 3 has type ‘\27[01m\27[K\27[01;34m\27[Kdouble\27[m\27[K\27[m\27[K’ [\27[01;35m\27[K-Wformat=\27[m\27[K]\
+  223 |                         sprintf(pos, \27[01;32m\27[K\"x: %d, pos: %d\"\27[m\27[K, \27[01;34m\27[Kplayer->pos.x\27[m\27[K, player->pos.y);\
+      |                                      \27[01;32m\27[K^~~~~~~~~~~~~~~~\27[m\27[K  \27[01;34m\27[K~~~~~~~~~~~~~\27[m\27[K\
+      |                                                                   \27[01;34m\27[K|\27[m\27[K\
+      |                                                                   \27[01;34m\27[Kdouble\27[m\27[K\
+\27[01m\27[Ksrc/game/game_main.c:223:38:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kformat ‘\27[01m\27[K\27[01;32m\27[K%d\27[m\27[K\27[m\27[K’ expects argument of type ‘\27[01m\27[K\27[01;32m\27[Kint\27[m\27[K\27[m\27[K’, but argument 4 has type ‘\27[01m\27[K\27[01;34m\27[Kdouble\27[m\27[K\27[m\27[K’ [\27[01;35m\27[K-Wformat=\27[m\27[K]\
+  223 |                         sprintf(pos, \27[01;32m\27[K\"x: %d, pos: %d\"\27[m\27[K, player->pos.x, \27[01;34m\27[Kplayer->pos.y\27[m\27[K);\
+      |                                      \27[01;32m\27[K^~~~~~~~~~~~~~~~\27[m\27[K                 \27[01;34m\27[K~~~~~~~~~~~~~\27[m\27[K\
+      |                                                                                  \27[01;34m\27[K|\27[m\27[K\
+      |                                                                                  \27[01;34m\27[Kdouble\27[m\27[K\
+\27[01m\27[Ksrc/game/game_main.c:82:17:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kunused variable ‘\27[01m\27[Kfinish\27[m\27[K’ [\27[01;35m\27[K-Wunused-variable\27[m\27[K]\
+   82 |         Vector2 \27[01;35m\27[Kfinish\27[m\27[K = (Vector2){.x = 0, .y = 1000};\
+      |                 \27[01;35m\27[K^~~~~~\27[m\27[K\
+At top level:\
+\27[01m\27[Kcc1:\27[m\27[K \27[01;36m\27[Knote: \27[m\27[Kunrecognized command-line option ‘\27[01m\27[K-Wno-gnu-line-marker\27[m\27[K’ may have been intended to silence earlier diagnostics\
+"
+}

@@ -1,0 +1,8 @@
+{
+    errdata = "\27[01m\27[Ksrc/screens/menus.c:\27[m\27[K In function ‘\27[01m\27[Kmainmenu\27[m\27[K’:\
+\27[01m\27[Ksrc/screens/menus.c:29:17:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kenumeration value ‘\27[01m\27[KDIR_LEFT\27[m\27[K’ not handled in switch [\27[01;35m\27[K-Wswitch\27[m\27[K]\
+   29 |                 \27[01;35m\27[Kswitch\27[m\27[K (s->dir) {\
+      |                 \27[01;35m\27[K^~~~~~\27[m\27[K\
+\27[01m\27[Ksrc/screens/menus.c:29:17:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kenumeration value ‘\27[01m\27[KDIR_RIGHT\27[m\27[K’ not handled in switch [\27[01;35m\27[K-Wswitch\27[m\27[K]\
+"
+}

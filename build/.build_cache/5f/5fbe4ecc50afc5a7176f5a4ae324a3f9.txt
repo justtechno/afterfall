@@ -1,0 +1,32 @@
+{
+    errdata = "\27[01m\27[Ksrc/game/game_main.c:\27[m\27[K In function ‘\27[01m\27[Kgame_iterate\27[m\27[K’:\
+\27[01m\27[Ksrc/game/game_main.c:223:33:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kpassing argument 1 of ‘\27[01m\27[Ksprintf\27[m\27[K’ discards ‘\27[01m\27[Kconst\27[m\27[K’ qualifier from pointer target type [\27[01;35m\27[K-Wdiscarded-qualifiers\27[m\27[K]\
+  223 |                         sprintf(\27[01;35m\27[Kpos\27[m\27[K, \"x: %d, pos: %d\", player->pos.x, player->pos.y);\
+      |                                 \27[01;35m\27[K^~~\27[m\27[K\
+In file included from \27[01m\27[Ksrc/game/game_main.c:7\27[m\27[K:\
+\27[01m\27[K/usr/include/stdio.h:372:38:\27[m\27[K \27[01;36m\27[Knote: \27[m\27[Kexpected ‘\27[01m\27[K\27[01;32m\27[Kchar * restrict\27[m\27[K\27[m\27[K’ but argument is of type ‘\27[01m\27[K\27[01;34m\27[Kconst char *\27[m\27[K\27[m\27[K’\
+  372 | extern int sprintf (\27[01;32m\27[Kchar *__restrict __s\27[m\27[K,\
+      |                     \27[01;32m\27[K~~~~~~~~~~~~~~~~~^~~\27[m\27[K\
+\27[01m\27[Ksrc/game/game_main.c:223:38:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kformat ‘\27[01m\27[K\27[01;32m\27[K%d\27[m\27[K\27[m\27[K’ expects argument of type ‘\27[01m\27[K\27[01;32m\27[Kint\27[m\27[K\27[m\27[K’, but argument 3 has type ‘\27[01m\27[K\27[01;34m\27[Kdouble\27[m\27[K\27[m\27[K’ [\27[01;35m\27[K-Wformat=\27[m\27[K]\
+  223 |                         sprintf(pos, \27[01;32m\27[K\"x: %d, pos: %d\"\27[m\27[K, \27[01;34m\27[Kplayer->pos.x\27[m\27[K, player->pos.y);\
+      |                                      \27[01;32m\27[K^~~~~~~~~~~~~~~~\27[m\27[K  \27[01;34m\27[K~~~~~~~~~~~~~\27[m\27[K\
+      |                                                                   \27[01;34m\27[K|\27[m\27[K\
+      |                                                                   \27[01;34m\27[Kdouble\27[m\27[K\
+\27[01m\27[Ksrc/game/game_main.c:223:38:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kformat ‘\27[01m\27[K\27[01;32m\27[K%d\27[m\27[K\27[m\27[K’ expects argument of type ‘\27[01m\27[K\27[01;32m\27[Kint\27[m\27[K\27[m\27[K’, but argument 4 has type ‘\27[01m\27[K\27[01;34m\27[Kdouble\27[m\27[K\27[m\27[K’ [\27[01;35m\27[K-Wformat=\27[m\27[K]\
+  223 |                         sprintf(pos, \27[01;32m\27[K\"x: %d, pos: %d\"\27[m\27[K, player->pos.x, \27[01;34m\27[Kplayer->pos.y\27[m\27[K);\
+      |                                      \27[01;32m\27[K^~~~~~~~~~~~~~~~\27[m\27[K                 \27[01;34m\27[K~~~~~~~~~~~~~\27[m\27[K\
+      |                                                                                  \27[01;34m\27[K|\27[m\27[K\
+      |                                                                                  \27[01;34m\27[Kdouble\27[m\27[K\
+\27[01m\27[Ksrc/game/game_main.c:82:17:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kunused variable ‘\27[01m\27[Kfinish\27[m\27[K’ [\27[01;35m\27[K-Wunused-variable\27[m\27[K]\
+   82 |         Vector2 \27[01;35m\27[Kfinish\27[m\27[K = (Vector2){.x = 0, .y = 1000};\
+      |                 \27[01;35m\27[K^~~~~~\27[m\27[K\
+\27[01m\27[Ksrc/game/game_main.c:223:25:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[K‘\27[01m\27[Kpos\27[m\27[K’ is used uninitialized [\27[01;35m\27[K-Wuninitialized\27[m\27[K]\
+  223 |                         \27[01;35m\27[Ksprintf(pos, \"x: %d, pos: %d\", player->pos.x, player->pos.y)\27[m\27[K;\
+      |                         \27[01;35m\27[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\27[m\27[K\
+\27[01m\27[Ksrc/game/game_main.c:222:37:\27[m\27[K \27[01;36m\27[Knote: \27[m\27[K‘\27[01m\27[Kpos\27[m\27[K’ was declared here\
+  222 |                         const char *\27[01;36m\27[Kpos\27[m\27[K;\
+      |                                     \27[01;36m\27[K^~~\27[m\27[K\
+At top level:\
+\27[01m\27[Kcc1:\27[m\27[K \27[01;36m\27[Knote: \27[m\27[Kunrecognized command-line option ‘\27[01m\27[K-Wno-gnu-line-marker\27[m\27[K’ may have been intended to silence earlier diagnostics\
+"
+}

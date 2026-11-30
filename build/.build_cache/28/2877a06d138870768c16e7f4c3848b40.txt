@@ -1,0 +1,18 @@
+{
+    errdata = "\27[01m\27[Ksrc/game/game_main.c:\27[m\27[K In function ‘\27[01m\27[Kgame_iterate\27[m\27[K’:\
+\27[01m\27[Ksrc/game/game_main.c:89:15:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kunused variable ‘\27[01m\27[Kfourth\27[m\27[K’ [\27[01;35m\27[K-Wunused-variable\27[m\27[K]\
+   89 |         float \27[01;35m\27[Kfourth\27[m\27[K = -8000;\
+      |               \27[01;35m\27[K^~~~~~\27[m\27[K\
+\27[01m\27[Ksrc/game/game_main.c:88:15:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kunused variable ‘\27[01m\27[Kthird\27[m\27[K’ [\27[01;35m\27[K-Wunused-variable\27[m\27[K]\
+   88 |         float \27[01;35m\27[Kthird\27[m\27[K = -6000;\
+      |               \27[01;35m\27[K^~~~~\27[m\27[K\
+\27[01m\27[Ksrc/game/game_main.c:87:15:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kunused variable ‘\27[01m\27[Ksecond\27[m\27[K’ [\27[01;35m\27[K-Wunused-variable\27[m\27[K]\
+   87 |         float \27[01;35m\27[Ksecond\27[m\27[K = -4000;\
+      |               \27[01;35m\27[K^~~~~~\27[m\27[K\
+\27[01m\27[Ksrc/game/game_main.c:86:15:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kunused variable ‘\27[01m\27[Kfirst\27[m\27[K’ [\27[01;35m\27[K-Wunused-variable\27[m\27[K]\
+   86 |         float \27[01;35m\27[Kfirst\27[m\27[K = -2000;\
+      |               \27[01;35m\27[K^~~~~\27[m\27[K\
+At top level:\
+\27[01m\27[Kcc1:\27[m\27[K \27[01;36m\27[Knote: \27[m\27[Kunrecognized command-line option ‘\27[01m\27[K-Wno-gnu-line-marker\27[m\27[K’ may have been intended to silence earlier diagnostics\
+"
+}

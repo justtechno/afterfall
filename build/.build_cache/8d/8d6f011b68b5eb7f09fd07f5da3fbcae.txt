@@ -1,0 +1,12 @@
+{
+    errdata = "\27[01m\27[Ksrc/game/game_main.c:\27[m\27[K In function ‘\27[01m\27[Kgame_iterate\27[m\27[K’:\
+\27[01m\27[Ksrc/game/game_main.c:127:17:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kunused variable ‘\27[01m\27[Kplayer_past_pos\27[m\27[K’ [\27[01;35m\27[K-Wunused-variable\27[m\27[K]\
+  127 |         Vector2 \27[01;35m\27[Kplayer_past_pos\27[m\27[K = player->pos;\
+      |                 \27[01;35m\27[K^~~~~~~~~~~~~~~\27[m\27[K\
+\27[01m\27[Ksrc/game/game_main.c:71:60:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Kunused parameter ‘\27[01m\27[Kbg\27[m\27[K’ [\27[01;35m\27[K-Wunused-parameter\27[m\27[K]\
+   71 | void game_iterate(Camera2D *cam, entity *player, \27[01;35m\27[KTexture2D bg\27[m\27[K, Texture2D tile, Font font) {\
+      |                                                  \27[01;35m\27[K~~~~~~~~~~^~\27[m\27[K\
+At top level:\
+\27[01m\27[Kcc1:\27[m\27[K \27[01;36m\27[Knote: \27[m\27[Kunrecognized command-line option ‘\27[01m\27[K-Wno-gnu-line-marker\27[m\27[K’ may have been intended to silence earlier diagnostics\
+"
+}
